@@ -100,3 +100,89 @@ body.light-theme .filter-btn:hover,body.light-theme .filter-btn.active{backgroun
 body.light-theme .back-to-top{background:#fff;color:#087f75}
 @media(max-width:680px){.nav-tools{margin-left:auto}.hero-card{animation:none}.nav-links a:not(.nav-contact)::after{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-card{animation:none}.typing-caret{animation:none}.skill-card,.project-card,.education-card,.contact-detail{transition:none}}
+
+/* Contact Form Styling */
+
+.contact-form {
+    max-width: 850px;
+    margin: 45px auto 0;
+    padding: 30px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-field label {
+    color: var(--text);
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--text);
+    font: inherit;
+    outline: none;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: var(--accent);
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.hidden-field {
+    display: none !important;
+}
+
+.contact-form button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 680px) {
+    .contact-form {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#contact-form {
+    scroll-margin-top: 120px;
+}
