@@ -126,8 +126,7 @@
           <a class="btn btn-primary" href="#contact-form">Send a Message ↓</a>
         </div>          
             <form id="contact-form" class="contact-form"
-                  action="https://formsubmit.co/pratulshukla45@gmail.com"
-                  method="POST">
+                  <form id="contact-form" class="contact-form"></form>
 
             <input type="hidden" name="_subject"
                   value="New Contact Message - Portfolio">
@@ -168,6 +167,7 @@
             <button type="submit" class="btn btn-primary">
               Send Message ↗
             </button>
+            <div id="form-status" role="status" aria-live="polite"></div>
 
           </form>
 
@@ -183,6 +183,8 @@
   </main>
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
   <footer class="footer"><div class="container"><span>© <span id="year"></span> Pratul Shukla</span><span>Designed & built with HTML, CSS and JavaScript.</span></div></footer>
-  <script src="script.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script src="script.js"></script>
 </body>
 </html>

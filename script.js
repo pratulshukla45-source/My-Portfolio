@@ -127,3 +127,44 @@ if ("IntersectionObserver" in window && observedSections.length) {
   }, { rootMargin: "-28% 0px -58% 0px", threshold: 0 });
   observedSections.forEach((section) => activeObserver.observe(section));
 }
+
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+  emailjs.init({
+    publicKey: "LJIuyCv4bDqONyAn1"
+  });
+
+  contactForm.addEventListener("submit", async function (event) {
+    event.preventDefault();
+
+    const status = document.getElementById("form-status");
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+
+    const originalText = submitButton.textContent;
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    status.textContent = "Sending your message...";
+
+    try {
+      await emailjs.sendForm(
+        "service_iszsgnr",
+        "template_9k25m9t",
+        contactForm
+      );
+
+      status.textContent = "Message sent successfully!";
+      contactForm.reset();
+
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+      status.textContent = "Message could not be sent. Please try again.";
+
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = originalText;
+    }
+  });
+}
