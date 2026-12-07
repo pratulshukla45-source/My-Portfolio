@@ -12,14 +12,12 @@ I have experience working with Python, Django, Django REST Framework, PostgreSQL
 - Responsive Web Design
 
 ## Skills
-- Python
-- Django
-- Django REST Framework
-- REST API Development
-- PostgreSQL
-- Git & GitHub
-- Postman
-- Swagger
+- **Core Technical:** Python, OOP, Data Structures & Algorithms
+- **Backend Development:** Django, Django REST Framework, REST API Development
+- **Frontend Development:** HTML5, CSS3, JavaScript, React.js
+- **Databases & Caching:** SQL, PostgreSQL, MySQL, Redis
+- **Machine Learning:** Machine Learning, Scikit-learn, Pandas, NumPy, TensorFlow, Keras, Deep Learning
+- **Tools:** Postman, Git, GitHub, VS Code, Jupyter Notebook, Power BI
 
 ## Portfolio Features
 - Modern and responsive UI
